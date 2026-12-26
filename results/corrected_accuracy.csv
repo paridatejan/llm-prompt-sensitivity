@@ -1,0 +1,6 @@
+prompt_type,sst2_original,sst2_first_label,gsm8k_last_number
+lexical,0.96,0.86,0.73
+syntactic,0.92,0.82,0.68
+structural,0.94,0.86,0.67
+contextual,1.0,0.93,0.3
+specificity,0.92,0.92,0.62

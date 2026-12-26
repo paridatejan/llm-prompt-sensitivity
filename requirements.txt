@@ -1,0 +1,13 @@
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+seaborn
+datasets
+groq
+bert-score
+rouge-score
+sentence-transformers
+nltk
+jupyter
